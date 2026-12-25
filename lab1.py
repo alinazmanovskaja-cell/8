@@ -27,8 +27,7 @@ class tests_lb1:
     def factorial(n: int) -> int:
         if not isinstance(n, int):
             raise TypeError("Аргумент должен быть целым числом")
-        if n < 0:
-            raise ValueError("Факториал определён только для неотрицательных чисел")
+      
         if n > 20:
             raise ValueError("Слишком большое число для вычисления факториала")
 
